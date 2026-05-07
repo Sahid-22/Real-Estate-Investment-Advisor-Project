@@ -1,0 +1,156 @@
+{
+  "classifier": [
+    {
+      "feature": "liquidity_score",
+      "importance_mean": 0.4445650546956645,
+      "importance_std": 0.006868011714236689
+    },
+    {
+      "feature": "livability_score",
+      "importance_mean": 0.3831280255171232,
+      "importance_std": 0.023560425036990025
+    },
+    {
+      "feature": "market_position_score",
+      "importance_mean": 0.3743000108666994,
+      "importance_std": 0.026780841368144792
+    },
+    {
+      "feature": "risk_score",
+      "importance_mean": 0.33896069392406164,
+      "importance_std": 0.013484217117664869
+    },
+    {
+      "feature": "city_price_discount",
+      "importance_mean": 0.04382439479066228,
+      "importance_std": 0.004057033143715507
+    },
+    {
+      "feature": "age_of_property",
+      "importance_mean": 0.015899612435919346,
+      "importance_std": 0.0015688840591516322
+    },
+    {
+      "feature": "state_price_discount",
+      "importance_mean": 0.009980055919463271,
+      "importance_std": 2.253726792627449e-05
+    },
+    {
+      "feature": "newness_score",
+      "importance_mean": 0.005948436365931342,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "property_type",
+      "importance_mean": 0.003976143141153021,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "price_per_sqft_calc",
+      "importance_mean": 0.0033160928189164642,
+      "importance_std": 0.0009334521175556704
+    },
+    {
+      "feature": "amenity_count",
+      "importance_mean": 0.001980182397677388,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "floor_ratio",
+      "importance_mean": 0.001980182397677388,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "state",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "city",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "furnished_status",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    }
+  ],
+  "regressor": [
+    {
+      "feature": "price_in_lakhs",
+      "importance_mean": 219.01513374080147,
+      "importance_std": 1.1453288989815216
+    },
+    {
+      "feature": "size_in_sqft",
+      "importance_mean": 4.762388251713005,
+      "importance_std": 0.025645005542181108
+    },
+    {
+      "feature": "amenity_count",
+      "importance_mean": 2.8534364680258535,
+      "importance_std": 0.026817537571056115
+    },
+    {
+      "feature": "liquidity_score",
+      "importance_mean": 2.704877548353675,
+      "importance_std": 0.03635196686709941
+    },
+    {
+      "feature": "livability_score",
+      "importance_mean": 2.6473941413032325,
+      "importance_std": 0.03721643862035196
+    },
+    {
+      "feature": "age_of_property",
+      "importance_mean": 2.2275295605341174,
+      "importance_std": 0.04702602589816966
+    },
+    {
+      "feature": "property_type",
+      "importance_mean": 0.6731536914223702,
+      "importance_std": 0.02945037135209381
+    },
+    {
+      "feature": "newness_score",
+      "importance_mean": 0.5305745880633046,
+      "importance_std": 0.02063444338183533
+    },
+    {
+      "feature": "risk_score",
+      "importance_mean": 0.11065928602724225,
+      "importance_std": 0.004204171721446733
+    },
+    {
+      "feature": "market_position_score",
+      "importance_mean": 0.06686401036709581,
+      "importance_std": 0.01044803711539023
+    },
+    {
+      "feature": "city_price_discount",
+      "importance_mean": 0.04976566246283857,
+      "importance_std": 0.0026175550342826324
+    },
+    {
+      "feature": "price_per_sqft_calc",
+      "importance_mean": 0.00228466313512928,
+      "importance_std": 0.0003284447348571188
+    },
+    {
+      "feature": "state_price_discount",
+      "importance_mean": 0.0005411873744793164,
+      "importance_std": 0.0008883403268788924
+    },
+    {
+      "feature": "state",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "city",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    }
+  ]
+}

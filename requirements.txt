@@ -1,0 +1,7 @@
+pandas>=2.3
+numpy>=2.2
+scikit-learn>=1.7
+joblib>=1.5
+mlflow>=3.0
+streamlit>=1.45
+matplotlib>=3.10

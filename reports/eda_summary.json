@@ -1,0 +1,91 @@
+{
+  "rows": 250000,
+  "columns": 45,
+  "median_price_lakhs": 253.87,
+  "median_size_sqft": 2747.0,
+  "median_price_per_sqft_lakhs": 0.09244747593959637,
+  "median_expected_roi_5y_pct": 41.59289018637591,
+  "good_investment_rate": 0.5,
+  "top_good_investment_cities": [
+    {
+      "city": "Gurgaon",
+      "listings": 6145,
+      "average_price_lakhs": 254.02754922701385,
+      "median_price_per_sqft": 0.09232582232582233,
+      "good_investment_rate": 0.503986981285598,
+      "median_roi_5y_pct": 41.59676322273411
+    },
+    {
+      "city": "Haridwar",
+      "listings": 6267,
+      "average_price_lakhs": 252.47600446784747,
+      "median_price_per_sqft": 0.09087527352297592,
+      "good_investment_rate": 0.5039093665230573,
+      "median_roi_5y_pct": 41.59036170930632
+    },
+    {
+      "city": "Jodhpur",
+      "listings": 6171,
+      "average_price_lakhs": 253.94790633608815,
+      "median_price_per_sqft": 0.09269120458891013,
+      "good_investment_rate": 0.5036460865337871,
+      "median_roi_5y_pct": 41.820872829619795
+    },
+    {
+      "city": "Trivandrum",
+      "listings": 6182,
+      "average_price_lakhs": 251.25880135878356,
+      "median_price_per_sqft": 0.09083209473497558,
+      "good_investment_rate": 0.5033969589129732,
+      "median_roi_5y_pct": 41.567891747433265
+    },
+    {
+      "city": "Bangalore",
+      "listings": 4144,
+      "average_price_lakhs": 258.45663851351355,
+      "median_price_per_sqft": 0.09344147710670779,
+      "good_investment_rate": 0.5031370656370656,
+      "median_roi_5y_pct": 41.4218525499177
+    },
+    {
+      "city": "Jaipur",
+      "listings": 6231,
+      "average_price_lakhs": 255.2462413737763,
+      "median_price_per_sqft": 0.09091432685385169,
+      "good_investment_rate": 0.5029690258385492,
+      "median_roi_5y_pct": 41.59619218750261
+    },
+    {
+      "city": "Ahmedabad",
+      "listings": 6411,
+      "average_price_lakhs": 253.58682732802993,
+      "median_price_per_sqft": 0.09193538737660784,
+      "good_investment_rate": 0.5028856652628295,
+      "median_roi_5y_pct": 41.590688886514826
+    },
+    {
+      "city": "Nagpur",
+      "listings": 4160,
+      "average_price_lakhs": 255.53201201923076,
+      "median_price_per_sqft": 0.09236398122080201,
+      "good_investment_rate": 0.5028846153846154,
+      "median_roi_5y_pct": 41.65729039019226
+    },
+    {
+      "city": "New Delhi",
+      "listings": 6306,
+      "average_price_lakhs": 251.61429590865842,
+      "median_price_per_sqft": 0.09098419178180817,
+      "good_investment_rate": 0.5025372660957818,
+      "median_roi_5y_pct": 41.571709347473146
+    },
+    {
+      "city": "Noida",
+      "listings": 6271,
+      "average_price_lakhs": 256.287206187211,
+      "median_price_per_sqft": 0.09437070938215103,
+      "good_investment_rate": 0.502312230904162,
+      "median_roi_5y_pct": 41.593904267507995
+    }
+  ]
+}

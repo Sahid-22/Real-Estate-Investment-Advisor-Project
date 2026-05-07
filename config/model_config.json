@@ -1,0 +1,12 @@
+{
+  "project": "Real Estate Investment Advisor",
+  "classification_target": "good_investment",
+  "regression_target": "projected_5yr_price_lakhs",
+  "test_size": 0.2,
+  "random_state": 42,
+  "investment_methodology": {
+    "summary": "The dataset has current listing features but no historical resale target. The project therefore creates transparent domain targets from affordability, livability, property condition, liquidity, and projected appreciation.",
+    "investment_score_threshold": "Median training investment score unless explicitly overridden.",
+    "five_year_projection": "Current price compounded by an engineered appreciation rate capped between 2.5% and 11.5% annually."
+  }
+}
