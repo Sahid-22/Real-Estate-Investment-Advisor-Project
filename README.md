@@ -301,3 +301,8 @@ The project currently includes:
 - GitHub-ready documentation
 
 This makes it suitable as a professional capstone, portfolio project, or applied machine learning case study in real estate investment analytics.
+
+## Author
+
+**Md Sahid Raza**  
+Email: `sahidraza2000@gmail.com`
